@@ -16,7 +16,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/health":
-            self._send(200, {"status": "ok"})
+            self._send(200, {"status": "ok", "uptime": "n/a"})
         elif self.path == "/version":
             self._send(200, {"version": "0.1.0"})
         elif self.path == "/items":
