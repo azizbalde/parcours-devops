@@ -1,0 +1,1 @@
+# Aucune dependance runtime : l'API utilise la bibliotheque standard Python.
