@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Projet fil rouge</title>
+</head>
+<body>
+  <h1>Items</h1>
+  <ul id="list"></ul>
+  <script>
+    fetch("/items").then(r => r.json()).then(items => {
+      document.getElementById("list").innerHTML =
+        items.map(i => `<li>${i.id} — ${i.name}</li>`).join("");
+    });
+  </script>
+</body>
+</html>
